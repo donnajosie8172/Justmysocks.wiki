@@ -213,11 +213,11 @@ Just My Socks 由搬瓦工（BandwagonHost）官方提供。
 镜像站：
 (如果主站打不开，直接使用镜像即可)
 
-- [Justmysocks 镜像2](https://justmysocks2.net/members/aff.php?aff=31334)
-- [Justmysocks 镜像3](https://justmysocks3.net/members/aff.php?aff=31334)
-- [Justmysocks 镜像4](https://justmysocks4.net/members/aff.php?aff=31334)
-- [Justmysocks 镜像5](https://justmysocks5.net/members/aff.php?aff=31334)
-- [Justmysocks 镜像6](https://justmysocks6.net/members/aff.php?aff=31334)
+- Justmysocks 镜像2[https://justmysocks2.net/](https://justmysocks2.net/members/aff.php?aff=31334)
+- Justmysocks 镜像3[https://justmysocks3.net/](https://justmysocks3.net/members/aff.php?aff=31334)
+- Justmysocks 镜像4[https://justmysocks4.net/](https://justmysocks4.net/members/aff.php?aff=31334)
+- Justmysocks 镜像5[https://justmysocks5.net/](https://justmysocks5.net/members/aff.php?aff=31334)
+- Justmysocks 镜像6[https://justmysocks6.net/](https://justmysocks6.net/members/aff.php?aff=31334)
 
 
 
