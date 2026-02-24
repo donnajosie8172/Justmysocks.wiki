@@ -1,7 +1,5 @@
 # 普通用户如何选择一个稳定的 VPN 服务（以 Just My Socks 为例）
 
-# 使用 VPN 最担心什么？一些选择标准与实践记录（以 Just My Socks 为例）
-
 > 本文仅分享个人在选择和使用 VPN / 代理服务时的判断逻辑与实践经验。  
 > 不讨论免费 VPN，不涉及技术绕过方案，仅围绕“如何选择一个长期稳定的付费服务”展开。
 
@@ -210,19 +208,18 @@ Just My Socks 由搬瓦工（BandwagonHost）官方提供。
 
 主站（可能无法直接访问）：
 
-https://justmysocks.net
+[text](https://justmysocks.net/members/aff.php?aff=31334)
 
 镜像站：
+(如果主站打不开，直接使用镜像即可)
 
-- https://justmysocks1.net  
-- https://justmysocks2.net  
-- https://justmysocks3.net  
-- https://justmysocks5.net  
-- https://justmysocks6.net  
+- [text](https://justmysocks1.net/members/aff.php?aff=31334)
+- [text](https://justmysocks2.net/members/aff.php?aff=31334)
+- [text](https://justmysocks3.net/members/aff.php?aff=31334)
+- [text](https://justmysocks4.net/members/aff.php?aff=31334)
+- [text](https://justmysocks5.net/members/aff.php?aff=31334)
 
-如果主站打不开，直接使用镜像即可。
 
-👉 【通过此链接进入官网】（替换为你的分佣链接）
 
 ---
 
@@ -277,7 +274,7 @@ https://justmysocks.net
 最新套餐以官网为准：
 
 https://justmysocks5.net/members/cart.php  
-（可替换为你的分佣链接）
+
 
 ---
 
@@ -285,7 +282,7 @@ https://justmysocks5.net/members/cart.php
 
 ### Step 1：进入官网
 
-使用你的分佣链接打开官网。
+
 
 ---
 
@@ -345,6 +342,10 @@ https://justmysocks5.net/members/cart.php
 ### 推荐方式：订阅链接
 
 1. 在后台复制订阅地址  
+<img width="1920" height="878" alt="image" src="https://github.com/user-attachments/assets/16265573-9418-47eb-b1f3-7f484744ea96" />
+
+<img width="1920" height="878" alt="image" src="https://github.com/user-attachments/assets/7881246d-0aab-43bf-8345-afe98a9d2338" />
+
 2. 打开客户端  
 3. 导入订阅  
 4. 选择节点  
@@ -418,12 +419,14 @@ Android：
 ## 一、为什么有多个 LA 节点？
 
 LA 套餐包含多组服务器，例如：
+<img width="1920" height="878" alt="image" src="https://github.com/user-attachments/assets/a4262371-6b0c-4971-a7ca-596c85345985" />
 
-- cXs1  
-- cXs2  
-- cXs3  
-- cXs4  
-- cXs5  
+
+- s1  
+- s2  
+- s3  
+- s4  
+- s5  
 - s801  
 
 不同节点使用不同路由线路，用于分流和稳定性保障。
@@ -432,28 +435,28 @@ LA 套餐包含多组服务器，例如：
 
 ## 二、各节点大致区别
 
-### cXs1 / cXs2
+### s1 / s2
 使用 CN2 GT 线路，联通与移动直连。
 
 适合日常使用。
 
 ---
 
-### cXs3
+### s3
 使用 CN2 GIA 直连。
 
 通常延迟更低。
 
 ---
 
-### cXs4
+### s4
 通过日本大阪 POP 转发。
 
 可作为备用节点。
 
 ---
 
-### cXs5
+### s5
 通过荷兰 POP，并结合 CN2 GIA 回程。
 
 作为补充线路存在。
