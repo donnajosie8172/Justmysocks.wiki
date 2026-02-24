@@ -281,18 +281,29 @@ https://justmysocks5.net/members/cart.php
 ## 七、购买流程
 
 ### Step 1：进入官网
+选择中文
+<img width="1920" height="829" alt="image" src="https://github.com/user-attachments/assets/ca3ca51c-a112-4026-bb55-acf9bce93169" />
+<img width="1920" height="550" alt="image" src="https://github.com/user-attachments/assets/d4e76ca4-0076-439e-9e42-6ccc4b7dbbe9" />
 
+### Step 2：注册账号
 
+填写：
+
+- 邮箱  
+- 设置密码  
+
+无需实名认证。
+---
+
+### Step 3：选择套餐
+<img width="1908" height="736" alt="image" src="https://github.com/user-attachments/assets/ac68a81e-e7af-417c-a16a-cc75a4729712" />
+
+<img width="1920" height="812" alt="image" src="https://github.com/user-attachments/assets/5df4f5e0-8bb3-4611-b644-5d2b81dfa870" />
 
 ---
 
-### Step 2：选择套餐
-
-点击“购买”。
-
----
-
-### Step 3：使用优惠码（可选）
+### Step 4：使用优惠码 
+<img width="1920" height="837" alt="image" src="https://github.com/user-attachments/assets/7947821d-3d2b-4cb1-89f4-7a82231d138a" />
 
 优惠码：JMS9272283
 
@@ -307,16 +318,6 @@ https://justmysocks5.net/members/cart.php
 
 ---
 
-### Step 4：注册账号
-
-填写：
-
-- 邮箱  
-- 设置密码  
-
-无需实名认证。
-
----
 
 ### Step 5：付款
 
@@ -328,6 +329,7 @@ https://justmysocks5.net/members/cart.php
 ---
 
 ### Step 6：进入后台
+<img width="1896" height="794" alt="image" src="https://github.com/user-attachments/assets/2b04cc4c-b4d3-41dd-a57b-b97444f986a8" />
 
 可以查看：
 
