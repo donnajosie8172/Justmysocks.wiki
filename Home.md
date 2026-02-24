@@ -208,16 +208,16 @@ Just My Socks 由搬瓦工（BandwagonHost）官方提供。
 
 主站（可能无法直接访问）：
 
-[text](https://justmysocks.net/members/aff.php?aff=31334)
+[Justmysocks 官方网站](https://justmysocks.net/members/aff.php?aff=31334)
 
 镜像站：
 (如果主站打不开，直接使用镜像即可)
 
-- [text](https://justmysocks1.net/members/aff.php?aff=31334)
-- [text](https://justmysocks2.net/members/aff.php?aff=31334)
-- [text](https://justmysocks3.net/members/aff.php?aff=31334)
-- [text](https://justmysocks4.net/members/aff.php?aff=31334)
-- [text](https://justmysocks5.net/members/aff.php?aff=31334)
+- [Justmysocks 镜像2](https://justmysocks2.net/members/aff.php?aff=31334)
+- [Justmysocks 镜像3](https://justmysocks3.net/members/aff.php?aff=31334)
+- [Justmysocks 镜像4](https://justmysocks4.net/members/aff.php?aff=31334)
+- [Justmysocks 镜像5](https://justmysocks5.net/members/aff.php?aff=31334)
+- [Justmysocks 镜像6](https://justmysocks6.net/members/aff.php?aff=31334)
 
 
 
@@ -238,7 +238,7 @@ Just My Socks 由搬瓦工（BandwagonHost）官方提供。
 - 多组服务器可切换  
 - 支持主流客户端  
 
-👉 【购买 JMS LA 500】（替换为分佣链接）
+👉 【购买 JMS LA 500】
 
 ---
 
