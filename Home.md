@@ -359,7 +359,13 @@ https://justmysocks5.net/members/cart.php
 
 Windows：
 - v2rayN
+<img width="1247" height="847" alt="image" src="https://github.com/user-attachments/assets/2cc525ce-f950-4931-bad5-fcc90904c0e4" />
+
 - Clash for Windows
+
+- Jamjam
+<img width="728" height="952" alt="image" src="https://github.com/user-attachments/assets/5d408b3e-e6d3-4850-a00e-2162adb1cabc" />
+
 
 macOS：
 - ClashX
@@ -386,7 +392,7 @@ Android：
 
 ### 是否需要实名？
 
-不强制实名认证。
+不需要实名认证。
 
 ---
 
